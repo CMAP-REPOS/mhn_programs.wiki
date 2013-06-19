@@ -1,1 +1,1 @@
-Welcome to the cmap.mhn wiki!
+Welcome to the mhn_programs wiki!
