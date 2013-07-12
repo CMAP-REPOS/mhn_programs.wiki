@@ -10,6 +10,6 @@ The tools each have their own wiki page containing a detailed overview. They are
 * **[[Update Highway Project Years|Update-Highway-Project-Years-Tool]]**: to finalize project completion years for a Conformity analysis
 
 Additionally, the toolbox contains some secondary tools in a toolset called "Utilities", whose functions are not directly related to the day-to-day maintenance of the network, nor the generation of Emme network files, but rather for some miscellaneous tasks that use MHN data as an input:
-* **[[Generate Directional Links|Generate-Directional-Links-(Utilities)-Tool]]**: to create a copy of the MHN's roads where two-way roads are represented by two distinct line features, digitized in opposite directions, instead of a single line with the "DIRECTIONS" attribute set to '2'
+* **[[Generate Directional Links|Generate-Directional-Links-(Utilities)-Tool]]**: to create a copy of the MHN's roads where two-way roads are represented by two distinct line features, digitized in opposite directions
 
 Finally, most of these scripts import the **[[MHN module|MHN-Module]]**, which contains a wide variety of frequently used methods and constants.
