@@ -13,5 +13,3 @@ Additionally, the toolbox contains some secondary tools in a toolset called "Uti
 * **[[Generate Directional Links|Generate-Directional-Links-(Utilities)-Tool]]**: to create a copy of the MHN's roads where two-way roads are represented by two distinct line features, digitized in opposite directions
 
 Finally, most of these scripts import the **[[MHN module|MHN-Module]]**, which contains a wide variety of frequently used methods and constants.
-
-Testing, testing, 1 2 3.
