@@ -4,7 +4,7 @@ The tools each have their own wiki page containing a detailed overview. They are
 * **[[Generate Highway Files|Generate-Highway-Files-Tool]]**: to create scenario network highway files for modeling in Emme
 * **[[Generate Transit Files|Generate-Transit-Files-Tool]]**: to create time-of-day-specific scenario network bus transit files for modeling in Emme 
 * **[[Import Future Bus Routes|Import-Future-Bus-Routes-Tool]]**: to import new or updated _planned_ bus route coding into the network from an Excel spreadsheet
-* **[[Import GTFS Bus Routes|Import-GTFS-Bus-Routes-Tool]]**: to import new _existing_ bus route coding (derived from current [CTA](http://www.transitchicago.com/developers/gtfs.aspx) & [Pace](http://www.pacebus.com/sub/about/data_services.asp) GTFS data in a separate procedure) into the network
+* **[[Import GTFS Bus Routes|Import-GTFS-Bus-Routes-Tool]]**: to import updated _existing_ bus route coding (derived from current [CTA](http://www.transitchicago.com/developers/gtfs.aspx) & [Pace](http://www.pacebus.com/sub/about/data_services.asp) GTFS data in a separate procedure) into the network
 * **[[Import Highway Projects|Import-Highway-Projects-Tool]]**: to import new or updated highway project coding into the network from an Excel spreadsheet
 * **[[Incorporate Edits|Incorporate-Edits-Tool]]**: to update network topology after geometric (i.e. non-attribute) edits
 * **[[Update Highway Project Years|Update-Highway-Project-Years-Tool]]**: to finalize project completion years for a Conformity analysis
