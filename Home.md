@@ -1,7 +1,7 @@
 This repository contains several Python scripts for updating and maintaining [CMAP](http://www.cmap.illinois.gov/)'s Master Highway Network [geodatabase](http://resources.arcgis.com/en/help/main/10.1/index.html#/A_quick_tour_of_the_geodatabase/003n00000002000000/), as well as exporting the network information into a format suitable for importing into [Emme](http://www.inro.ca/en/products/emme/index.php) networks for travel demand modeling, which are designed to be called through tools in a custom ArcGIS Toolbox (also included in the repo).
 
 The tools each have their own wiki page containing a detailed overview. They are listed here with a brief explanation of when they should be used:
-* [**Generate Highway Files**](Generate-Highway-Files-Tool): to create scenario network highway files for modeling in Emme
+* [**Generate Highway Files**](./Generate-Highway-Files-Tool): to create scenario network highway files for modeling in Emme
 * [**Generate Transit Files**](Generate-Transit-Files-Tool): to create time-of-day-specific scenario network bus transit files for modeling in Emme 
 * [**Import Future Bus Routes**](Import-Future-Bus-Routes-Tool): to import new or updated future (planned) bus route coding into the network from an Excel spreadsheet
 * [**Import GTFS Bus Routes**](Import-GTFS-Bus-Routes-Tool): to import new bus route coding (derived from current [CTA](http://www.transitchicago.com/developers/gtfs.aspx) & [Pace](http://www.pacebus.com/sub/about/data_services.asp) GTFS data in a separate procedure) into the network
