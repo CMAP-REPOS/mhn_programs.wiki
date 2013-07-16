@@ -3,7 +3,7 @@ For a specified scenario and output directory, this tool exports all of the nece
 The program coding_overlap.sas is called (via sasrun.bat) to verify that multiple projects do not reference the same link with conflicting coding regarding the number of through-lanes.
 
 The program generate_highway_files_2.sas is called (via sasrun.bat) to apply all of the MHN's highway project coding and format the final files for Emme. The list file (generate_highway_files_2.lst, in the output **highway** folder) _must_ be reviewed after the programs complete to ensure no coding errors were encountered. (These errors will not prevent this program from running.) This SAS program looks for the following coding issues:
-* Replace links (ACTION = 2) without a corresponding link to draw its attributes from.
+* Replace links (`ACTION = 2`) without a corresponding link to draw its attributes from.
 * Links missing required attributes.
 
 A scenario-specific file of vertex coordinates (linkshape.in) is also created by this tool, which can be imported into Emme to display true network geometry instead of simply straight lines.
