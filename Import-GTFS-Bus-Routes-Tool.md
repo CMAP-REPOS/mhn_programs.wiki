@@ -1,1 +1,11 @@
-Documentation about import_gtfs_bus_routes.py
+This tool is used to perform a mass-import of bus runs -- pre-processed from GTFS data during a separate procedure, and provided in the form of two CSV files: one of header data, and one of itinerary data. The user must specify whether to import the coding into the **bus_base** or **bus_current** feature class and itinerary table. (Since the **bus_current** data is likely to be updated more frequently, that is the default.) Any existing bus runs in the specified feature class will be deleted before the new ones are imported.
+
+The program import_gtfs_bus_routes_2.sas is called (via sasrun.bat) to import the coding data directly from the CSVs, perform some error checking and reformat the data for import into the coverage. This program checks for the following errors:
+* Route data without corresponding itinerary data and vice-versa.
+* Unavailable ANODE-BNODE values or itinerary segment directional issues.
+* Coding applied to zone centroid connectors.
+* Itinerary gaps.
+* Too many layovers coded in an itinerary.
+* If errors are encountered, they are written to temp/import_gtfs_bus_routes_2.lst, all processing stops before any data are imported into the geodatabase, and the user is prompted to correct the issues before re-running the tool.
+
+To import _planned_ bus routes (which are not included in GTFS data), the [[Import Future Bus Routes tool]] should be run.
