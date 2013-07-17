@@ -6,4 +6,4 @@ Some such variables are:
 * `scenario_years`: a dictionary of the numeric scenario codes used for Conformity networks, and the years they correspond to.
 * `tod_periods`: a dictionary of the time-of-day period codes and their corresponding hours (as well as a SQL-formatted query for selecting all of the bus runs that fall within each).
 
-The module also specifies a number of paths for file inputs/outputs based on the location of the version of the MHN geodatabase currently being processed.
+The module also specifies a number of paths for feature classes, itinerary tables, and input/output directories based on the location of the version of the MHN geodatabase currently being processed.
