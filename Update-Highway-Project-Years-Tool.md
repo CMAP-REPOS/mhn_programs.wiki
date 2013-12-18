@@ -2,9 +2,9 @@ This tool updates the completion years of projects to be included in Conformity 
 
 Parameters (pre-requisites for running this script):
 
-1. A CSV file containing TIPIDs & completion years of conformed projects (default: import/year.csv).
-2. A CSV file containing TIPIDs & completion years of coded exempt projects (default: import/required.csv).
-3. A CSV file containing TIPIDs of conformed projects deemed uncodable (default: import/no_code.csv).
+1. A CSV file containing TIPIDs & completion years of codable Conformed projects (default: import/year.csv).
+2. A CSV file containing TIPIDs & completion years of codable Exempt Tested projects (default: import/required.csv).
+3. A CSV file containing TIPIDs of Conformed or Exempt Tested projects deemed uncodable (default: import/no_code.csv).
 4. A current version of the Master Rail Network (MRN) geodatabase.
 
 Output files, if errors encountered:
