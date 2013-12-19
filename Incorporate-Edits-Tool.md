@@ -5,7 +5,8 @@ Since all of the updates are based on the links, any other geometric changes in 
 New links _must_ have a valid value for the BASELINK and DIRECTIONS attributes. Additionally, if the link is set to be a base link (`BASELINK = 1`), then the tool will verify that all other required attributes have valid values. If not, the user will be alerted as to which links need changes. ANODE/BNODE/ABB values should always be left for the tool to calculate automatically: adjusting them manually can result in much more time spent troubleshooting if any errors are made.
 
 This tool will also check for illegal geometric edits, and alert the user if any exist. Illegal edits specifically include:
-* **duplicate node IDs**: the same node is referenced by the ANODE or BNODE of two different links, even though the corresponding endpoints are not coincident.
-* **overlapping nodes**: two coincident link endpoints have conflicting ANODE/BNODE values.
+
+* **duplicate node IDs**: the same node is referenced by the ANODE or BNODE of two different links, even though the corresponding endpoints are not coincident
+* **overlapping nodes**: two coincident link endpoints have conflicting ANODE/BNODE values
 
 This tool has no parameters to specify before running.

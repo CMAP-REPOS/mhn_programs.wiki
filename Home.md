@@ -1,6 +1,7 @@
 This repository contains several Python scripts for updating and maintaining [CMAP](http://www.cmap.illinois.gov/)'s Master Highway Network [geodatabase](http://resources.arcgis.com/en/help/main/10.1/index.html#/A_quick_tour_of_the_geodatabase/003n00000002000000/), as well as exporting the network information into a format suitable for importing into [Emme](http://www.inro.ca/en/products/emme/index.php) networks for travel demand modeling, which are designed to be called through tools in a custom ArcGIS Toolbox (also included in the repo).
 
 The tools each have their own wiki page containing a detailed overview. They are listed here with a brief explanation of when they should be used:
+
 * **[[Export Future Network|Export Future Network Tool]]**: to build the network to a future year's coded state (mainly for GTFS processing).
 * **[[Generate Highway Files|Generate Highway Files Tool]]**: to create scenario network highway files for modeling in Emme.
 * **[[Generate Transit Files|Generate Transit Files Tool]]**: to create time-of-day-specific scenario network bus transit files for modeling in Emme.
@@ -11,6 +12,7 @@ The tools each have their own wiki page containing a detailed overview. They are
 * **[[Update Highway Project Years|Update Highway Project Years Tool]]**: to finalize project completion years for a Conformity analysis.
 
 Additionally, the toolbox contains some secondary tools in a toolset called "Utilities", whose functions are not directly related to the day-to-day maintenance of the network, nor the generation of Emme network files, but rather for some miscellaneous tasks that use MHN data as an input:
+
 * **[[Generate Directional Links|Generate Directional Links (Utilities) Tool]]**: to create a copy of the MHN's roads where two-way roads are represented by two distinct line features, digitized in opposite directions
 * **[[Straighten Selected Links|Straighten Selected Links (Utilities) Tool]]**: to remove all non-endpoint vertices from selected links, to facilitate reshaping
 
