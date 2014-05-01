@@ -14,6 +14,7 @@ The tools each have their own wiki page containing a detailed overview. They are
 Additionally, the toolbox contains some secondary tools in a toolset called "Utilities", whose functions are not directly related to the day-to-day maintenance of the network, nor the generation of Emme network files, but rather for some miscellaneous tasks that use MHN data as an input:
 
 * **[[Generate Directional Links|Generate Directional Links (Utilities) Tool]]**: to create a copy of the MHN's roads where two-way roads are represented by two distinct line features, digitized in opposite directions
+* **[[Generate IRIS Correspondence Table|Generate IRIS Correspondence Table (Utilities) Tool]]**: to attempt to match all MHN arterial links to an IRIS link, based on a combination of geometry and road name attributes.
 * **[[Straighten Selected Links|Straighten Selected Links (Utilities) Tool]]**: to remove all non-endpoint vertices from selected links, to facilitate reshaping
 
 Finally, most of these scripts import the **[[MHN module]]**, which contains a wide variety of frequently used methods and constants.
