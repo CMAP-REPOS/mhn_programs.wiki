@@ -2,7 +2,6 @@ This repository contains several Python scripts for updating and maintaining [CM
 
 The tools each have their own wiki page containing a detailed overview. They are listed here with a brief explanation of when they should be used:
 
-* **[[Export Future Network|Export Future Network Tool]]**: to build the network to a future year's coded state (mainly for GTFS processing).
 * **[[Generate Highway Files|Generate Highway Files Tool]]**: to create scenario network highway files for modeling in Emme.
 * **[[Generate Transit Files|Generate Transit Files Tool]]**: to create time-of-day-specific scenario network bus transit files for modeling in Emme.
 * **[[Import Future Bus Routes|Import Future Bus Routes Tool]]**: to import new or updated _planned_ bus route coding into the network from an Excel spreadsheet.
@@ -13,6 +12,7 @@ The tools each have their own wiki page containing a detailed overview. They are
 
 Additionally, the toolbox contains some secondary tools in a toolset called "Utilities", whose functions are not directly related to the day-to-day maintenance of the network, nor the generation of Emme network files, but rather for some miscellaneous tasks that use MHN data as an input:
 
+* **[[Export Future Network|Export Future Network (Utilities) Tool]]**: to build the network to a future year's coded state (mainly for GTFS processing).
 * **[[Generate Directional Links|Generate Directional Links (Utilities) Tool]]**: to create a copy of the MHN's roads where two-way roads are represented by two distinct line features, digitized in opposite directions
 * **[[Generate IRIS Correspondence Table|Generate IRIS Correspondence Table (Utilities) Tool]]**: to attempt to match all MHN arterial links to an IRIS link, based on a combination of geometry and road name attributes.
 * **[[Straighten Selected Links|Straighten Selected Links (Utilities) Tool]]**: to remove all non-endpoint vertices from selected links, to facilitate reshaping
