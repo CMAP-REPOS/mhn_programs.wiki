@@ -9,7 +9,7 @@ This tool checks for the following errors:
 * Incorrect action code applied to skeleton links
 * Duplicate ANODE-BNODE coding within a single project
 * Missing required attributes on new links (`ACTION = 4`)
-* Missing replace node values or unusable attribute values on replace links (`ACTION = 2`)
+* Missing or invalid replace node values, or unusable attribute values on replace links (`ACTION = 2`)
 * If errors are encountered, they are written to temp/import_highway_projects_2.lst, all processing stops before any data are imported into the geodatabase and the user is prompted to correct the issues
 
 Neither this tool nor the project coding spreadsheet provides a means of specifying a project's completion year. The COMPLETION_YEAR attribute in the hwyproj attribute table can be edited manually after a successful import. Alternatively, if the project is imported for use in a Conformity analysis, the COMPLETION_YEAR attribute will be adjusted automatically when the [[Update Highway Project Years tool]] is run.
