@@ -10,8 +10,12 @@ For each TOD, the program generate_transit_files_2.sas is called (via sasrun.bat
 * Itinerary gaps
 * Too many layovers (more than 2) coded in an itinerary
 
-With the help of generate_transit_files_3.sas, files of CTA rail and Metra stops are created for auxiliary link processing.
+Files of CTA rail and Metra stops are created from MRN batchin files for auxiliary link processing.
 
-The distances between sets of bus stops, rail stops and zone centroids are calculated and, with the help of generate_transit_files_4.sas, the final Emme transit batchin file is written.
+The distances between sets of bus stops, rail stops and zone centroids are calculated and, with the help of generate_transit_files_3.sas<sup>1</sup>, the final Emme transit batchin file is written.
 
 Once all batchin files have been generated for a given scenario, the highway and rail linkshape files (created by the [[Generate Highway Files tool]] and Master Rail Network (MRN) processing, respectively) are merged together into a single file (linkshape_X00.in). This file will be placed in a "linkshape" folder in the same root folder as the highway and transit files. It can be imported into Emme to display true network geometry instead of simply straight lines.
+
+---
+
+1. Prior to the C14Q3 release, the code currently in generate_transit_files_3.sas was all in generate_transit_files_4.sas, while generate_transit_files_3.sas performed the same task as the `generate_rail_pnt_files()` function now in generate_transit_files.py. Once that function was written, the old generate_transit_files_3.sas was deleted and generate_transit_files_4.sas was renamed for numerical consistency.
