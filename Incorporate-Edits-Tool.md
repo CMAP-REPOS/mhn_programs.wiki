@@ -9,4 +9,4 @@ This tool will also check for illegal geometric edits, and alert the user if any
 * **duplicate node IDs**: the same node is referenced by the ANODE or BNODE of two different links, even though the corresponding endpoints are not coincident
 * **overlapping nodes**: two coincident link endpoints have conflicting ANODE/BNODE values
 
-This tool has no parameters to specify before running.
+The only parameter to specify before running this tool is the path to the edited MHN geodatabase.
