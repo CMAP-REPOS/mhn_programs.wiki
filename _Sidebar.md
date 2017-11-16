@@ -11,7 +11,7 @@
 - [[Incorporate Edits|Incorporate Edits Tool]]
 - [[Update Highway Project Years|Update Highway Project Years Tool]]
 
-### Utilies
+### Utilities
 - [[Export Future Network|Export Future Network (Utilities) Tool]]
 - [[Generate Directional Links|Generate Directional Links (Utilities) Tool]]
 - [[Generate IRIS Correspondence Table|Generate IRIS Correspondence Table (Utilities) Tool]]
