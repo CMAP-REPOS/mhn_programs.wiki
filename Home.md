@@ -1,4 +1,4 @@
-This repository contains several Python scripts for updating and maintaining [CMAP](http://www.cmap.illinois.gov/)'s Master Highway Network [geodatabase](http://resources.arcgis.com/en/help/main/10.1/index.html#/A_quick_tour_of_the_geodatabase/003n00000002000000/), as well as exporting the network information into a format suitable for importing into [Emme](http://www.inro.ca/en/products/emme/index.php) networks for travel demand modeling, which are designed to be called through tools in a custom ArcGIS Toolbox (also included in the repo).
+This repository contains several Python scripts for updating and maintaining [CMAP](http://www.cmap.illinois.gov/)'s Master Highway Network [geodatabase](http://desktop.arcgis.com/en/arcmap/latest/manage-data/geodatabases/a-quick-tour-of-the-geodatabase.htm), as well as exporting the network information into a format suitable for importing into [Emme](http://www.inro.ca/en/products/emme/index.php) networks for travel demand modeling, which are designed to be called through tools in a custom ArcGIS Toolbox (also included in the repo).
 
 The tools each have their own wiki page containing a detailed overview. They are listed here with a brief explanation of when they should be used:
 
@@ -13,9 +13,10 @@ The tools each have their own wiki page containing a detailed overview. They are
 Additionally, the toolbox contains some secondary tools in a toolset called "Utilities", whose functions are not directly related to the day-to-day maintenance of the network, nor the generation of Emme network files, but rather for some miscellaneous tasks that use MHN data as an input:
 
 * **[[Export Future Network|Export Future Network (Utilities) Tool]]**: to build the network to a future year's coded state (mainly for GTFS processing).
-* **[[Generate Directional Links|Generate Directional Links (Utilities) Tool]]**: to create a copy of the MHN's roads where two-way roads are represented by two distinct line features, digitized in opposite directions
+* **[[Export Highway Project Coding|Export Highway Project Coding (Utilities) Tool]]**: to export data from the highway project coding table into a CSV to facilitate modification of existing coding.
+* **[[Generate Directional Links|Generate Directional Links (Utilities) Tool]]**: to create a copy of the MHN's roads where two-way roads are represented by two distinct line features, digitized in opposite directions.
 * **[[Generate IRIS Correspondence Table|Generate IRIS Correspondence Table (Utilities) Tool]]**: to attempt to match all MHN arterial links to an IRIS link, based on a combination of geometry and road name attributes.
-* **[[Straighten Selected Links|Straighten Selected Links (Utilities) Tool]]**: to remove all non-endpoint vertices from selected links, to facilitate reshaping
+* **[[Straighten Selected Links|Straighten Selected Links (Utilities) Tool]]**: to remove all non-endpoint vertices from selected links, to facilitate reshaping.
 * **[[Update MHN Base Year (Utilities) Tool]]**: to create a copy of the MHN geodatabase with the network built to a future year (a la Export Future Network) but with all highway project coding, bus routes, etc. fully intact.
 
 Finally, most of these scripts import the **[[MHN module]]**, which contains a wide variety of frequently used methods and constants.

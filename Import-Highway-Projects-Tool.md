@@ -12,4 +12,6 @@ This tool checks for the following errors:
 * Missing or invalid replace node values, or unusable attribute values on replace links (`ACTION = 2`)
 * If errors are encountered, they are written to temp/import_highway_projects_2.lst, all processing stops before any data are imported into the geodatabase and the user is prompted to correct the issues
 
-Neither this tool nor the project coding spreadsheet provides a means of specifying a project's completion year. The COMPLETION_YEAR attribute in the hwyproj attribute table can be edited manually after a successful import. Alternatively, if the project is imported for use in a Conformity analysis, the COMPLETION_YEAR attribute will be adjusted automatically when the [[Update Highway Project Years tool]] is run.
+When updating the coding for an existing project, this process can be facilitated by exporting the existing coding with the [[Export Highway Project Coding utility|Export Highway Project Coding (Utilities) Tool]], then modifying the coding in the output CSV and saving it in XLSX format before re-importing it.
+
+Neither this tool nor the project coding spreadsheet provides a means of specifying a project's completion year. The COMPLETION_YEAR attribute in the **hwyproj** attribute table can be edited manually after a successful import. Alternatively, if the project is imported for use in a Conformity analysis, the COMPLETION_YEAR attribute will be adjusted automatically when the [[Update Highway Project Years tool]] is run.
