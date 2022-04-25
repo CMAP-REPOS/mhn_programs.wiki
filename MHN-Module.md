@@ -2,7 +2,7 @@ This module (MHN.py), imported by virtually all of the other MHN processing scri
 
 Some such variables are:
 
-* `base_year`: the year which the MHN baselinks and their attributes represent -- *should be updated if the base year is changed with the [[Update MHN Base Year (Utilities) tool]]*
+* `base_year`: the year which the MHN baselinks and their attributes represent, not necessarily the same as the Scenario 100 year -- *should be updated if the base year is changed with the [[Update MHN Base Year (Utilities) tool]]*
 * `bus_years`: a dictionary specifying the years represented by the bus routes in **bus_base** and **bus_current** -- *should be updated if new GTFS data is loaded with the [[Import GTFS Bus Routes tool]]*
 * `centroid_ranges`: a dictionary of the zone centroids corresponding to various geographies (i.e. `centroid_ranges['Chicago']` returns the range 1-717)
 * `min_node_id` & `max_node_id`: the lowest and highest numbers that can be assigned as node IDs (other than zone centroids & POEs) -- currently capped at 29999 to avoid overlapping with MRN nodes
