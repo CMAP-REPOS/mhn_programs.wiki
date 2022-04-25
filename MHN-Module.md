@@ -2,10 +2,14 @@ This module (MHN.py), imported by virtually all of the other MHN processing scri
 
 Some such variables are:
 
-* `centroid_ranges`: a dictionary of the zone centroids corresponding to various geographies (i.e. `centroid_ranges['Chicago']` would return the range 1-309)
+* `base_year`: the year which the MHN baselinks and their attributes represent -- *should be updated if the base year is changed with the [[Update MHN Base Year (Utilities) tool]]*
+* `bus_years`: a dictionary specifying the years represented by the bus routes in **bus_base** and **bus_current** -- *should be updated if new GTFS data is loaded with the [[Import GTFS Bus Routes tool]]*
+* `centroid_ranges`: a dictionary of the zone centroids corresponding to various geographies (i.e. `centroid_ranges['Chicago']` returns the range 1-717)
+* `min_node_id` & `max_node_id`: the lowest and highest numbers that can be assigned as node IDs (other than zone centroids & POEs) -- currently capped at 29999 to avoid overlapping with MRN nodes
 * `projection`: the definition of the specific Illinois State Plane (NAD27) projection that all MHN/MRN data is stored in
 * `scenario_years`: a dictionary of the numeric scenario codes used for Conformity networks, and the years they correspond to
 * `tod_periods`: a dictionary of the time-of-day period codes and their corresponding hours (as well as a SQL-formatted query for selecting all of the bus runs that fall within each)
+* `ampm_tods`: a dictionary for converting the *AMPM1*/*AMPM2* codes from the MHN links into the travel models time-of-day periods
 
 The module also specifies a number of paths for feature classes, itinerary tables, and input/output directories based on the location of the version of the MHN geodatabase currently being processed.
 
